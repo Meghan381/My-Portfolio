@@ -1,0 +1,24 @@
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #020617;
+    color: white;
+}
+.section-padding {
+    padding: 5rem 1.5rem;
+}
+@media (min-width: 768px) {
+    .section-padding {
+        padding: 5rem 3rem;
+    }
+}
+@media (min-width: 1024px) {
+    .section-padding {
+        padding: 5rem 6rem;
+    }
+}
+.glass {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}

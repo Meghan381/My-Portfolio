@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meghan Makihio Makanta | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-950 text-white">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold tracking-tighter text-white">
+                MEGHAN<span class="text-emerald-400">.DEV</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors">Home</a>
+                <a href="#about" class="text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors">About</a>
+                <a href="#skills" class="text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors">Skills</a>
+                <a href="#projects" class="text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors">Projects</a>
+                <a href="#contact" class="text-sm font-medium text-slate-300 hover:text-emerald-400 transition-colors">Contact</a>
+                <a href="#contact" class="px-5 py-2 bg-emerald-500 text-slate-950 text-sm font-bold rounded-full hover:bg-emerald-400 transition-all">Hire Me</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="menu-toggle" class="md:hidden text-white">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-white/10 shadow-xl md:hidden">
+            <div class="flex flex-col p-6 gap-4">
+                <a href="#home" class="mobile-link text-lg font-medium text-slate-300 hover:text-emerald-400">Home</a>
+                <a href="#about" class="mobile-link text-lg font-medium text-slate-300 hover:text-emerald-400">About</a>
+                <a href="#skills" class="mobile-link text-lg font-medium text-slate-300 hover:text-emerald-400">Skills</a>
+                <a href="#projects" class="mobile-link text-lg font-medium text-slate-300 hover:text-emerald-400">Projects</a>
+                <a href="#contact" class="mobile-link text-lg font-medium text-slate-300 hover:text-emerald-400">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center section-padding pt-32">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="inline-block px-3 py-1 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full mb-6 uppercase tracking-wider">
+                        Available for opportunities
+                    </span>
+                    <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
+                        Meghan Makihio <br />
+                        <span class="text-emerald-400">Makanta.</span>
+                    </h1>
+                    <p class="text-lg text-slate-300 mb-8 max-w-lg leading-relaxed">
+                        I am a <span class="text-white font-semibold">Frontend Developer</span> based in Kenya. I specialize in building beautiful, responsive, and user-friendly web interfaces.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="px-8 py-4 bg-emerald-500 text-slate-950 font-bold rounded-2xl hover:bg-emerald-400 transition-all flex items-center gap-2 shadow-lg shadow-emerald-500/20">
+                            Hire Me
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="meghan_cv.pdf" download="meghan_cv.pdf" class="px-8 py-4 bg-slate-900 border border-white/10 text-white font-semibold rounded-2xl hover:bg-slate-800 transition-all flex items-center gap-2">
+                            <i data-lucide="download" class="w-4 h-4"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-[3/4] rounded-[3rem] overflow-hidden bg-slate-800 relative z-10 border-4 border-white/5">
+                        <img src="IMG-20240110-WA0033_084925.jpg" alt="Meghan Makihio Makanta" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-emerald-500 rounded-full blur-3xl opacity-30 -z-0"></div>
+                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-blue-500 rounded-full blur-3xl opacity-30 -z-0"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding bg-slate-900/50">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div class="flex justify-center">
+                        <div class="relative">
+                            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-8 border-slate-800 shadow-2xl">
+                                <img src="meghan_about.jpeg" alt="About Meghan" class="w-full h-full object-cover">
+                            </div>
+                            <div class="absolute -bottom-4 -right-4 bg-emerald-500 text-slate-950 p-4 rounded-full shadow-lg">
+                                <i data-lucide="code-2" class="w-6 h-6"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">About Me</h2>
+                        <p class="text-slate-300 mb-8 leading-relaxed">
+                            I am a dedicated Frontend Developer based in Muranga, Kenya. I have a passion for creating visually stunning and highly functional web applications. My expertise lies in modern technologies like HTML, CSS, Java, SQL, and JavaScript.
+                        </p>
+                        <p class="text-slate-300 mb-10 leading-relaxed">
+                            I believe in writing clean, maintainable code and staying up-to-date with the latest industry trends. My goal is to deliver digital solutions that not only meet business requirements but also provide an exceptional user experience.
+                        </p>
+
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                                    <i data-lucide="user" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Name</p>
+                                    <p class="text-sm font-semibold text-white">Meghan Makihio Makanta</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                                    <i data-lucide="mail" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Email</p>
+                                    <p class="text-sm font-semibold text-white">makantameghan@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Location</p>
+                                    <p class="text-sm font-semibold text-white">Kenya, Muranga</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                                    <i data-lucide="briefcase" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Profession</p>
+                                    <p class="text-sm font-semibold text-white">Frontend Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding bg-slate-950">
+            <div class="max-w-7xl mx-auto text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">My Skills</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">
+                    I've developed a strong foundation in frontend technologies and modern web development practices.
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid gap-8">
+                <!-- Skill Item -->
+                <div class="skill-item">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="flex items-center gap-2 font-semibold text-slate-200">
+                            <i data-lucide="layout" class="w-5 h-5"></i> HTML
+                        </div>
+                        <span class="text-sm font-bold text-emerald-400">95%</span>
+                    </div>
+                    <div class="h-3 w-full bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-emerald-500 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="flex items-center gap-2 font-semibold text-slate-200">
+                            <i data-lucide="layout" class="w-5 h-5"></i> CSS
+                        </div>
+                        <span class="text-sm font-bold text-emerald-400">90%</span>
+                    </div>
+                    <div class="h-3 w-full bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-emerald-500 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="flex items-center gap-2 font-semibold text-slate-200">
+                            <i data-lucide="code-2" class="w-5 h-5"></i> JavaScript
+                        </div>
+                        <span class="text-sm font-bold text-emerald-400">92%</span>
+                    </div>
+                    <div class="h-3 w-full bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-emerald-500 rounded-full" style="width: 92%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="flex items-center gap-2 font-semibold text-slate-200">
+                            <i data-lucide="server" class="w-5 h-5"></i> Java
+                        </div>
+                        <span class="text-sm font-bold text-emerald-400">85%</span>
+                    </div>
+                    <div class="h-3 w-full bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-emerald-500 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="flex items-center gap-2 font-semibold text-slate-200">
+                            <i data-lucide="database" class="w-5 h-5"></i> SQL
+                        </div>
+                        <span class="text-sm font-bold text-emerald-400">80%</span>
+                    </div>
+                    <div class="h-3 w-full bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-emerald-500 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding bg-zinc-900 text-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
+                        <p class="text-zinc-400 max-w-xl">
+                            A selection of my recent work, ranging from web applications to experimental tools.
+                        </p>
+                    </div>
+                    <button class="text-emerald-400 font-semibold flex items-center gap-2 hover:text-emerald-300 transition-colors">
+                        View All Projects <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Project Card 1 -->
+                    <div class="group bg-zinc-800 rounded-3xl overflow-hidden border border-zinc-700 hover:border-emerald-500/50 transition-all">
+                        <div class="aspect-video overflow-hidden relative">
+                            <img src="fashion_blog.png" alt="Fashion New Blog" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <a href="#" class="p-4 bg-white text-zinc-900 rounded-full shadow-xl">
+                                    <i data-lucide="external-link" class="w-6 h-6"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">HTML</span>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">CSS</span>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">JS</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Fashion New Blog</h3>
+                            <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                                A stylish blog platform for the latest fashion trends, featuring high-quality imagery and editorial content.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-emerald-400 transition-colors">
+                                View Project <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 -->
+                    <div class="group bg-zinc-800 rounded-3xl overflow-hidden border border-zinc-700 hover:border-emerald-500/50 transition-all">
+                        <div class="aspect-video overflow-hidden relative">
+                            <img src="eric-prouzet-VkQjb4rZuPo-unsplash.jpg" alt="Swahili Dishes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <a href="#" class="p-4 bg-white text-zinc-900 rounded-full shadow-xl">
+                                    <i data-lucide="external-link" class="w-6 h-6"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">HTML</span>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">CSS</span>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">JS</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Swahili Dishes</h3>
+                            <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                                A culinary guide and recipe platform dedicated to authentic Swahili cuisine and cultural heritage.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-emerald-400 transition-colors">
+                                View Project <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3 -->
+                    <div class="group bg-zinc-800 rounded-3xl overflow-hidden border border-zinc-700 hover:border-emerald-500/50 transition-all">
+                        <div class="aspect-video overflow-hidden relative">
+                            <img src="WhatsApp Image 2026-02-19 at 22.08.24.jpeg" alt="Golden spark Smart Ride" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <a href="#" class="p-4 bg-white text-zinc-900 rounded-full shadow-xl">
+                                    <i data-lucide="external-link" class="w-6 h-6"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">HTML</span>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">CSS</span>
+                                <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded">JS</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Golden Spark Smart Ride</h3>
+                            <p class="text-zinc-400 text-sm mb-6 leading-relaxed">
+                                A modern ride-sharing application with smart features for efficient vehicle management and user safety.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-2 text-sm font-bold text-white hover:text-emerald-400 transition-colors">
+                                View Project <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding bg-slate-900/50">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-16">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">Let's Connect</h2>
+                        <p class="text-slate-300 mb-10 leading-relaxed">
+                            I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+                        </p>
+
+                        <div class="space-y-6 mb-10">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Email Me</p>
+                                    <p class="font-semibold text-white">makantameghan@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-2xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Location</p>
+                                    <p class="font-semibold text-white">Kenya, Muranga</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <a href="#" class="w-12 h-12 rounded-2xl bg-slate-800 text-white flex items-center justify-center hover:bg-emerald-500 hover:text-slate-950 transition-all">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-2xl bg-slate-800 text-white flex items-center justify-center hover:bg-emerald-500 hover:text-slate-950 transition-all">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-2xl bg-slate-800 text-white flex items-center justify-center hover:bg-emerald-500 hover:text-slate-950 transition-all">
+                                <i data-lucide="twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-800/50 p-8 md:p-12 rounded-[2.5rem] border border-white/5">
+                        <form class="space-y-6" onsubmit="event.preventDefault()">
+                            <div class="grid sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Name</label>
+                                    <input type="text" placeholder="Your Name" class="w-full px-5 py-4 bg-slate-900 border border-white/10 rounded-2xl text-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Email</label>
+                                    <input type="email" placeholder="your@email.com" class="w-full px-5 py-4 bg-slate-900 border border-white/10 rounded-2xl text-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Message</label>
+                                <textarea rows="5" placeholder="How can I help you?" class="w-full px-5 py-4 bg-slate-900 border border-white/10 rounded-2xl text-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500 transition-all resize-none"></textarea>
+                            </div>
+                            <button class="w-full py-5 bg-emerald-500 text-slate-950 font-bold rounded-2xl hover:bg-emerald-400 transition-all shadow-lg shadow-emerald-500/20">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 md:px-12 border-t border-white/5 bg-slate-950">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-xl font-bold tracking-tighter text-white">
+                MEGHAN<span class="text-emerald-400">.DEV</span>
+            </div>
+
+            <p class="text-sm text-slate-500">
+                &copy; <span id="year"></span> Meghan Makihio Makanta. All rights reserved.
+            </p>
+
+            <div class="flex gap-6">
+                <a href="#" class="text-slate-400 hover:text-emerald-400 transition-colors"><i data-lucide="github" class="w-5 h-5"></i></a>
+                <a href="#" class="text-slate-400 hover:text-emerald-400 transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                <a href="#" class="text-slate-400 hover:text-emerald-400 transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
